@@ -1,0 +1,4 @@
+interface:
+  display_name: "WebGL Cinematic"
+  short_description: "Export fixed-step WebGL animation as a silent MP4"
+  default_prompt: "$webgl-cinematic Render the included Meridian at 1280×720, 30 fps for 8 seconds. Verify 240 frames with ffprobe and deliver the silent MP4 and three stills."

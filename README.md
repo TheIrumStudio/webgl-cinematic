@@ -1,5 +1,7 @@
 # WebGL Cinematic
 
+[Work with AI](#work-with-ai) · [Skills and plugins](https://github.com/TheIrumStudio/creative-plugins)
+
 [**Download the 8-second film · 1280×720, 30 fps**](https://github.com/TheIrumStudio/webgl-cinematic/raw/refs/heads/main/docs/Meridian.mp4) · [ZIP](https://github.com/TheIrumStudio/webgl-cinematic/archive/refs/heads/main.zip)
 
 Turn a WebGL scene into a silent MP4 with frame-by-frame timing. The demo, **Meridian**, follows a solar eclipse across a rippling sea in three camera shots.
@@ -38,11 +40,62 @@ The server binds to 127.0.0.1 and exposes only the capture page, selected module
 
 Use even dimensions from 16 to 4096 and integer fps from 1 to 120. Duration times fps must yield 1–100,000 whole frames. Actual limits depend on your GPU and FFmpeg build. Run `npm test` to check timing, local frame acceptance and a short FFmpeg encode. This test uses synthetic input. Open the browser demo separately to exercise WebGL.
 
-## Use with Codex
+## Work with AI
 
-Copy [skills/webgl-cinematic](skills/webgl-cinematic/) into your project's `.agents/skills/`, including its subfolders and license.
+Choose **one** setup for your assistant. Run commands in a terminal, reopen your agent, then paste a task below. The examples use local tools and need no paid model API in the scripts.
 
-> $webgl-cinematic Render my Three.js scene in three shots, with cuts at 3 and 5 seconds. Export eight seconds at 1080p and 30 fps, then verify the 240-frame MP4.
+**Local tools**  Node.js 20+, WebGL 2, FFmpeg with libx264 and ffprobe. Custom scenes need a bundled createScene module.
+
+### Install a plugin or skill
+
+**Claude Code**
+
+```sh
+claude plugin marketplace add TheIrumStudio/creative-plugins
+claude plugin install webgl-cinematic@theirumstudio
+```
+
+**Codex CLI**
+
+```sh
+codex plugin marketplace add TheIrumStudio/creative-plugins
+codex plugin add webgl-cinematic@theirumstudio
+```
+
+Register the [studio marketplace](https://github.com/TheIrumStudio/creative-plugins) once per client. For the following clients, run the matching block only.
+
+```sh
+# Google Antigravity
+agy plugin install https://github.com/TheIrumStudio/webgl-cinematic
+
+# Gemini CLI
+gemini extensions install https://github.com/TheIrumStudio/webgl-cinematic --ref=v1.1.0
+
+# GitHub Copilot CLI
+copilot plugin marketplace add TheIrumStudio/creative-plugins
+copilot plugin install webgl-cinematic@theirumstudio
+
+# Cursor / Agent Skills
+npx skills add TheIrumStudio/webgl-cinematic --skill webgl-cinematic -a cursor
+```
+
+To choose a different agent or skill, run `npx skills add TheIrumStudio/webgl-cinematic`. Alternatively, copy a complete skill folder from [skills/](skills/) to the project’s `.agents/skills/` or `.claude/skills/` directory. Keep its license and assets.
+
+### Give the agent a task
+
+In Claude Code, use the slash command for the installed plugin. For Codex, use the dollar-prefixed skill name. In Gemini, Antigravity, Copilot or Cursor, ask for the skill by name and paste the task.
+
+**[webgl-cinematic](skills/webgl-cinematic/SKILL.md)** · Claude Code `/webgl-cinematic:webgl-cinematic` · Codex `$webgl-cinematic`
+
+> Render the included Meridian at 1280×720, 30 fps for 8 seconds. Verify 240 frames with ffprobe and deliver the silent MP4 and three stills.
+
+**With your own input**
+
+> Adapt my local Three.js scene to createScene(canvas). Test a one-second clip at 24 fps before rendering the full sequence.
+
+For a chat assistant without local execution, attach the relevant SKILL.md or share its link and ask for a plan, file changes and commands. Ask it to label untested steps. A link alone cannot run your local tools.
+
+[Browse all five skills and the optional read-only MCP guide](https://github.com/TheIrumStudio/creative-plugins). [Free for noncommercial use](LICENSE). [Paid written agreement required before commercial use](COMMERCIAL.md).
 
 ## License
 

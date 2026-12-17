@@ -1,0 +1,19 @@
+# WebGL Cinematic
+
+> Render a WebGL canvas at fixed time steps with camera cuts, proof frames and silent H.264 export. Free for noncommercial use. Commercial use requires a paid license.
+
+카메라 컷과 고정 시간 간격을 설정해 WebGL 장면을 무음 MP4와 검수 이미지로 내보냅니다.
+
+Node.js 20+, WebGL 2, FFmpeg with libx264 and ffprobe. Custom scenes need a bundled createScene module.
+
+## Skills
+
+- [webgl-cinematic](https://raw.githubusercontent.com/TheIrumStudio/webgl-cinematic/main/skills/webgl-cinematic/SKILL.md): Export fixed-step WebGL animation as a silent MP4
+
+## Setup and terms
+
+- [Examples](https://github.com/TheIrumStudio/webgl-cinematic#work-with-ai)
+- [한국어](https://github.com/TheIrumStudio/webgl-cinematic/blob/main/README.ko.md)
+- [License](https://github.com/TheIrumStudio/webgl-cinematic/blob/main/LICENSE)
+- [Paid commercial use](https://github.com/TheIrumStudio/webgl-cinematic/blob/main/COMMERCIAL.md)
+- [Marketplace](https://github.com/TheIrumStudio/creative-plugins)

@@ -1,0 +1,50 @@
+{
+  "name": "webgl-cinematic",
+  "version": "1.1.0",
+  "description": "Render a WebGL canvas at fixed time steps with camera cuts, proof frames and silent H.264 export. Free for noncommercial use. Commercial use requires a paid license.",
+  "author": {
+    "name": "The Irum Studio Co., Ltd.",
+    "email": "support@theirumstudio.com",
+    "url": "https://theirumstudio.com/"
+  },
+  "homepage": "https://github.com/TheIrumStudio/webgl-cinematic",
+  "repository": "https://github.com/TheIrumStudio/webgl-cinematic",
+  "license": "LicenseRef-TheIrumStudio-Noncommercial-1.0",
+  "keywords": [
+    "agent-skills",
+    "claude-code",
+    "claude-code-plugin",
+    "codex-plugin",
+    "codex-skill",
+    "gemini-cli-extension",
+    "antigravity-plugin",
+    "github-copilot",
+    "cursor-skills",
+    "webgl2",
+    "ffmpeg",
+    "animation",
+    "video-rendering",
+    "h264",
+    "threejs"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "WebGL Cinematic",
+    "shortDescription": "Render WebGL scenes to MP4",
+    "longDescription": "Render a WebGL canvas at fixed time steps with camera cuts, proof frames and silent H.264 export. Free for noncommercial use. Commercial use requires a paid license. Node.js 20+, WebGL 2, FFmpeg with libx264 and ffprobe. Custom scenes need a bundled createScene module.",
+    "developerName": "The Irum Studio Co., Ltd.",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/TheIrumStudio/webgl-cinematic",
+    "supportURL": "https://github.com/TheIrumStudio/webgl-cinematic/issues",
+    "termsOfServiceURL": "https://github.com/TheIrumStudio/webgl-cinematic/blob/main/LICENSE",
+    "defaultPrompt": [
+      "Render an eight-second WebGL film at 30 fps."
+    ],
+    "logo": "./assets/studio.png",
+    "composerIcon": "./assets/studio.png"
+  }
+}
