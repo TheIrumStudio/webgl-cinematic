@@ -1,6 +1,6 @@
 # WebGL Cinematic
 
-[**Download the 8-second test render · 480×270, 5 fps**](https://github.com/TheIrumStudio/webgl-cinematic/raw/refs/heads/main/docs/Meridian.mp4) · [ZIP](https://github.com/TheIrumStudio/webgl-cinematic/archive/refs/heads/main.zip)
+[**Download the 8-second film · 1280×720, 30 fps**](https://github.com/TheIrumStudio/webgl-cinematic/raw/refs/heads/main/docs/Meridian.mp4) · [ZIP](https://github.com/TheIrumStudio/webgl-cinematic/archive/refs/heads/main.zip)
 
 Turn a WebGL scene into a silent MP4 with frame-by-frame timing. The demo, **Meridian**, follows a solar eclipse across a rippling sea in three camera shots.
 

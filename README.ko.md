@@ -1,6 +1,6 @@
 # WebGL Cinematic
 
-[**8초 테스트 영상 내려받기 · 480×270, 5fps**](https://github.com/TheIrumStudio/webgl-cinematic/raw/refs/heads/main/docs/Meridian.mp4) · [ZIP](https://github.com/TheIrumStudio/webgl-cinematic/archive/refs/heads/main.zip)
+[**8초 시연 영상 내려받기 · 1280×720, 30fps**](https://github.com/TheIrumStudio/webgl-cinematic/raw/refs/heads/main/docs/Meridian.mp4) · [ZIP](https://github.com/TheIrumStudio/webgl-cinematic/archive/refs/heads/main.zip)
 
 WebGL 장면을 한 프레임씩 렌더링해 무음 MP4로 저장합니다. 예제 **Meridian**은 바다 위 일식을 세 가지 카메라 구도로 보여 줍니다.
 
