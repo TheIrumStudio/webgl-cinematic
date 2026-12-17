@@ -1,0 +1,18 @@
+{
+  "name": "webgl-cinematic",
+  "version": "1.1.0",
+  "author": {
+    "name": "The Irum Studio Co., Ltd.",
+    "email": "support@theirumstudio.com",
+    "url": "https://theirumstudio.com/"
+  },
+  "license": "LicenseRef-TheIrumStudio-Noncommercial-1.0",
+  "homepage": "https://github.com/TheIrumStudio/webgl-cinematic",
+  "repository": "https://github.com/TheIrumStudio/webgl-cinematic",
+  "description": "Render a WebGL canvas at fixed time steps with camera cuts, proof frames and silent H.264 export. Noncommercial use is free. Paid commercial license required.",
+  "displayName": "WebGL Cinematic",
+  "logo": "assets/studio.png",
+  "suggestedPrompts": [
+    "Render an eight-second WebGL film at 30 fps."
+  ]
+}
