@@ -1,0 +1,4 @@
+.DS_Store
+/out/
+/.scratch/
+node_modules/

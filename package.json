@@ -1,0 +1,12 @@
+{
+  "name": "webgl-cinematic",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "license": "SEE LICENSE IN LICENSE",
+  "engines": {"node": ">=20"},
+  "scripts": {
+    "start": "node skills/webgl-cinematic/scripts/render.mjs",
+    "test": "node --test test/render.test.mjs"
+  }
+}
