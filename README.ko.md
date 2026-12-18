@@ -100,3 +100,5 @@ Claude Code에서는 플러그인 명령을, Codex에서는 달러 기호가 붙
 ## 이용 조건
 
 © 2026 The Irum Studio Co., Ltd. [비영리 목적](LICENSE)은 무료입니다. 영리 이용은 사전에 [별도 유료 서면 계약](COMMERCIAL.md)이 필요합니다. [스튜디오에 문의하기](mailto:support@theirumstudio.com)
+
+상업 이용 문의와 이용 등록(선택): [theirumstudio.com/license](https://theirumstudio.com/license/)
