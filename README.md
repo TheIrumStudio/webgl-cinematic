@@ -100,3 +100,5 @@ For a chat assistant without local execution, attach the relevant SKILL.md or sh
 ## License
 
 © 2026 The Irum Studio Co., Ltd. Free for [noncommercial use](LICENSE). Commercial use requires a [separate paid written agreement](COMMERCIAL.md) in advance. [Contact the studio](mailto:support@theirumstudio.com).
+
+Commercial license inquiries and optional use registration: [theirumstudio.com/license](https://theirumstudio.com/license/en/)
