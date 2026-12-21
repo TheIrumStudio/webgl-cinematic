@@ -8,7 +8,7 @@ Turn a WebGL scene into a silent MP4 with frame-by-frame timing. The demo, **Mer
 
 [한국어](README.ko.md) · [Camera and scene guide](skills/webgl-cinematic/references/adapter.md) · [Noncommercial license](LICENSE)
 
-![A golden eclipse reflected in the sea, rendered with WebGL](docs/preview.jpg)
+<img src="docs/preview.gif" alt="A golden eclipse reflected in a rippling sea, rendered with WebGL in three camera shots" width="100%">
 
 ## Render your first shot
 
