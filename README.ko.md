@@ -8,7 +8,7 @@ WebGL 장면을 한 프레임씩 렌더링해 무음 MP4로 저장합니다. 예
 
 [English](README.md) · [장면 연결 가이드](skills/webgl-cinematic/references/adapter.md) · [비영리 라이선스](LICENSE)
 
-![WebGL로 그린 일식과 바다에 비친 금빛 고리](docs/preview.jpg)
+<img src="docs/preview.gif" alt="WebGL로 그린 일식과 바다에 비친 금빛 고리, 세 개의 카메라 장면" width="100%">
 
 ## 첫 영상 만들기
 
