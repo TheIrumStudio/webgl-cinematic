@@ -38,7 +38,7 @@ export function encode(dest, fps) {
   return enc
 }
 
-function capture({width,height,fps,frames,seconds}, key) {
+function capture({width,height,fps,frames,seconds}) {
   return `<!doctype html><meta charset="utf-8"><title>WebGL Cinematic</title>
   <style>body{background:#081019;color:#eee;font:16px system-ui}canvas{display:block;max-width:95vw;max-height:84vh}</style>
   <canvas width="${width}" height="${height}"></canvas><p>Loading…</p>
@@ -53,7 +53,7 @@ function capture({width,height,fps,frames,seconds}, key) {
         if(canvas.width!==${width}||canvas.height!==${height}) throw Error('Unexpected canvas size')
         const body=await new Promise(ok=>canvas.toBlob(ok,'image/jpeg',.98))
         if(!body) throw Error('Frame capture failed')
-        const reply=await fetch('./frame/'+frame,{method:'POST',headers:{'X-Capture':'${key}'},body})
+        const reply=await fetch('./frame/'+frame,{method:'POST',body})
         if(!reply.ok) throw Error('Frame '+frame+' failed: '+await reply.text())
         status.textContent=(frame+1)+' / '+frames
       }
@@ -68,7 +68,7 @@ export async function serve(settings) {
   const rail=readFileSync(new URL('../assets/timeline.mjs',import.meta.url))
   mkdirSync(out,{recursive:true})
   const dir=mkdtempSync(join(out,'take-')), file=join(dir,'film.mp4')
-  const path='/'+randomBytes(24).toString('hex')+'/', key=randomBytes(24).toString('hex')
+  const path='/'+randomBytes(24).toString('hex')+'/'
   const proofs=new Set([0,Math.floor(frames/2),frames-1])
   let next=0, busy=false, encoder, origin, timer
   function stop(error) {
@@ -97,12 +97,12 @@ export async function serve(settings) {
     if('http://'+req.headers.host!==origin || !req.url.startsWith(path)) return reply(404)
     const name=req.url.slice(path.length)
     if(req.method==='GET') {
-      if(name===''&&!next) return reply(200,capture(settings,key),'text/html')
+      if(name===''&&!next) return reply(200,capture(settings),'text/html')
       if(name==='scene.mjs') return reply(200,module,'text/javascript')
       if(name==='timeline.mjs') return reply(200,rail,'text/javascript')
       return reply(404)
     }
-    if(req.method!=='POST'||req.headers.origin!==origin||req.headers['x-capture']!==key||
+    if(req.method!=='POST'||req.headers.origin!==origin||
        req.headers['content-type']!=='image/jpeg') return reply(403)
     if(busy||next>=frames||name!=='frame/'+next) return reply(409)
     busy=true
