@@ -29,15 +29,15 @@ test('local capture accepts ordered JPEGs and finishes a silent timed MP4',async
   assert.equal((await fetch(origin)).status,404)
   assert.equal((await fetch(url+'LICENSE')).status,404)
   const page=await (await fetch(url)).text()
-  const token=page.match(/'X-Capture':'([a-f0-9]+)'/)[1]
-  const post=async(i,body,key=token,site=origin)=>
-    (await fetch(url+'frame/'+i,{method:'POST',body,headers:{
-      Origin:site,'Content-Type':'image/jpeg','X-Capture':key
-    }})).status
+  assert.match(page,/fetch\('\.\/frame\/'\+frame/)
+  const post=async(i,body,site=origin,base=url,type='image/jpeg')=>
+    (await fetch(base+'frame/'+i,{method:'POST',body,headers:{Origin:site,'Content-Type':type}})).status
   const data=execFileSync('ffmpeg',['-loglevel','error','-f','lavfi','-i','testsrc=size=64x48',
     '-frames:v','1','-f','image2pipe','-c:v','mjpeg','-threads','1','pipe:1'])
-  assert.equal(await post(0,data,'wrong'),403)
-  assert.equal(await post(0,data,token,'https://example.org'),403)
+  assert.equal(await post(0,data,origin,origin+'/'),404)
+  assert.equal(await post(0,data,origin,origin+'/'+'0'.repeat(48)+'/'),404)
+  assert.equal(await post(0,data,'https://example.org'),403)
+  assert.equal(await post(0,data,origin,url,'text/plain'),403)
   assert.equal(await post(0,'invalid'),400)
   assert.equal(await post(1,data),409)
   for(let i=0;i<4;i++) assert.equal(await post(i,data),200)
